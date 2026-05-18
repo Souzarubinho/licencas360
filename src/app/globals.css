@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #f8fafc; /* Very light slate/gray background */
+  --color-foreground: #0f172a; /* Slate 900 for main text */
+  --color-card: #ffffff; /* Pure white for cards */
+  --color-card-border: #e2e8f0; /* Slate 200 for borders */
+  --color-primary: #00c4cc; /* Cyan/Teal from the screenshots */
+  --color-primary-hover: #00aeb5;
+  --color-sidebar-bg: #1e293b; /* Slate 800 for sidebar */
+  --color-sidebar-fg: #f8fafc;
+  --color-sidebar-muted: #94a3b8; /* Slate 400 */
+  --color-sidebar-active: #00c4cc;
+  --color-danger: #ef4444; /* Red for Vencida */
+  --color-warning: #f59e0b; /* Yellow/Orange for Vencendo */
+  --color-success: #10b981; /* Green for Ativa */
+}
+
+@layer base {
+  html, body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: 'Inter', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  * {
+    border-color: var(--color-card-border);
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
